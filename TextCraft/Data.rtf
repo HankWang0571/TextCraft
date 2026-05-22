@@ -1,0 +1,428 @@
+{\rtf1\ansi\ansicpg936\deff0\nouicompat\deflang2052\deflangfe2052{\fonttbl{\f0\fnil\fcharset0 Consolas;}{\f1\fnil\fcharset134 \'cb\'ce\'cc\'e5;}}
+{\colortbl ;\red64\green0\blue128;\red255\green255\blue255;\red0\green255\blue255;\red255\green128\blue0;\red0\green0\blue0;\red163\green21\blue21;\red192\green192\blue192;\red255\green128\blue64;\red255\green0\blue0;\red128\green128\blue128;\red0\green0\blue255;\red128\green0\blue255;\red0\green128\blue64;\red128\green0\blue0;\red0\green255\blue0;\red0\green0\blue160;\red0\green128\blue0;\red128\green64\blue0;\red0\green255\blue128;\red255\green128\blue255;\red255\green255\blue0;\red128\green255\blue255;\red0\green128\blue255;\red0\green192\blue0;\red64\green128\blue128;\red0\green255\blue64;}
+{\*\generator Riched20 10.0.26100}{\info{\horzdoc}{\*\lchars ([\'7b\'a1\'a4\'a1\'ae\'a1\'b0\'a1\'b4\'a1\'b6\'a1\'b8\'a1\'ba\'a1\'be\'a1\'b2\'a1\'bc\'a3\'a8\'a3\'ae\'a3\'db\'a3\'fb\'a1\'ea\'a3\'a4}{\*\fchars !),.:;?]\'7d\'a1\'a7\'a1\'a4\'a1\'a6\'a1\'a5\'a8D\'a1\'ac\'a1\'af\'a1\'b1\'a1\'ad\'a1\'c3\'a1\'a2\'a1\'a3\'a1\'a8\'a1\'a9\'a1\'b5\'a1\'b7\'a1\'b9\'a1\'bb\'a1\'bf\'a1\'b3\'a1\'bd\'a3\'a1\'a3\'a2\'a3\'a7\'a3\'a9\'a3\'ac\'a3\'ae\'a3\'ba\'a3\'bb\'a3\'bf\'a3\'dd\'a3\'e0\'a3\'fc\'a3\'fd\'a1\'ab\'a1\'e9}}
+\viewkind4\uc1 
+\pard\widctlpar\kerning2\f0\fs24 Model=Global\{levels=9, startlevel=0, stars=4, pictures=6, lostwords=10, winwords=10,bgm=BG60015201\}\par
+\cf1  _____ _______  _______    ____ ____      _    _____ _____ \par
+|_   _| ____\\ \\/ /_   _|  / ___|  _ \\    / \\  |  ___|_   _|\par
+  | | |  _|  \\  /  | |   | |   | |_) |  / _ \\ | |_    | |  \par
+  | | | |___ /  \\  | |   | |___|  _ <  / ___ \\|  _|   | |  \par
+  |_| |_____/_/\\_\\ |_|    \\____|_| \\_\\/_/   \\_\\_|     |_|  \par
+\cf0\par
+Model=CommonColor\{text=0, self=1, enemy=2,fragment=3\}\par
+   \cf2 T\cf3 S\cf4 E\cf3 F\cf4\par
+\cf0\par
+Model=Player\cf5\{life=100,speed=80,weapon1name=Bullet01,weapon1x=3,weapon1y=1\}\cf6\par
+\cf7      \\\par
+   >-=\cf3 >\cf7 =-\par
+     /\par
+\par
+\cf0 Model=Bullet01\{hurt=1,interval=200,speed=40,dstart=0,dend=0,burst=1,cd=0,sfxr=1,vol=0.3,wav=2,frq.bse=0.48,frq.sld=-0.5,env.atk=0.1,env.sst=0.1,env.dcy=0.07\cf5 ,env.pch=0.7,hpf.frq=0.4\cf0\}\par
+\cf7      \cf3 ==\par
+\cf0\par
+Model=Enemy1\{life=5,speed=30,\cf5 weapon1name=Bullet1,\cf0 weapon1x=1,weapon1y=1, bgm=\cf5 BG373737373701003E370000370137013E37000039013901403900003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E37403900003901390139014039000000003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E3740390000390139013901403900000000\cf0\}\par
+\cf7       /|\par
+    -\cf8 <\cf7 =\cf8 E\cf7\par
+      \\|\par
+\cf5\par
+Model=Bullet1\{hurt=10,interval=50,speed=10,dstart=180,dend=180,burst=1,cd=4500\cf0 ,sfxr=1,vol=0.5,frq.bse=0.27,frq.sld=-0.4,env.sst=0.2,env.dcy=0.1\cf5\}\cf7\par
+\cf8    -\par
+\cf5\par
+Model=Enemy2\cf0\{life=10,speed=30,\cf5 weapon1name=Bullet2,weapon1x=3,weapon1y=0,weapon2name=Bullet2,weapon2x=3,weapon2y=2\cf0 , bgm=\cf5 BG373737373701003E370000370137013E37000039013901403900003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E37403900003901390139014039000000003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E3740390000390139013901403900000000\}\par
+\cf7     \cf8 +\cf7 -q\par
+ <===EH\cf8\{\par
+\cf7     \cf8 +\cf7 -d\par
+\par
+\cf5 Model=Bullet2\{hurt=10,interval=50,speed=10,dstart=170,dend=190,burst=2,cd=4000, sfxr=2, wav=2, env.sst=0.14, env.pch=0.12, env.dcy=0.12, frq.bse=0.31, frq.sld=-0.39, dty.cyc=0.007, dty.swp=0.003, flg.ofs=0.077, flg.swp=-0.07,hpf.frq=0.13\}\cf7\par
+\cf8 +\cf0\par
+\par
+\cf5 Model=Enemy3\cf0\{life=20,speed=30,\cf5 weapon1name=Bullet3,weapon1x=0,weapon1y=1\cf0 , bgm=\cf5 BG373737373701003E370000370137013E37000039013901403900003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E37403900003901390139014039000000003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E3740390000390139013901403900000000\}\par
+\cf7     ___\par
+    _)(\par
+ \cf8 (\cf7 =E+--=\cf4 >\cf7  \par
+    \'af)(\par
+    \'af\'af\'af\par
+\cf0 Model=\cf5 Bullet3\{hurt=15,interval=50,speed=15,dstart=160,dend=200,burst=3,cd=3500\cf0 ,sfxr=2,wav=0,env.sst=0.15,env.dcy=0.21,env.pch=0.12,frq.bse=0.13,frq.sld=-0.11,dty.cyc=0.86,dty.swp=-0.04,flg.ofs=0.05,flg.swp=-0.05\cf5\}\cf7\par
+\cf8   (((\cf9\par
+\cf7\par
+\cf0\par
+\cf5 Model=Enemy4\{life=40,speed=25,weapon1name=Bullet4,weapon1x=1,weapon1y=2,weapon2name=Bullet4,weapon2x=1,weapon2y=4, \cf0 ,bgm=\cf5 BG373737373701003E370000370137013E37000039013901403900003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E37403900003901390139014039000000003B013B423B40423B433B40433B423B4042373E373D3E3740393E40393D393D3E3B3B423B40423B433B40433B423B404237373E373D3E3740390000390139013901403900000000\}\par
+\cf7      /\\\par
+    / /\par
+   \cf8 /\cf7 __\\\par
+  <(   \cf4 >\cf7\par
+   \cf8\\\cf7\'af\'af/\par
+    \\ \\\par
+     \\/\par
+\par
+\cf5 Model=Bullet4\{hurt=20,interval=50,speed=20,dstart=150,dend=210,burst=5,cd=3000,sfxr=1,wav=0,env.sst=0.0036,env.pch=0.48,env.dcy=0.16,frq.bse=0.13,arp.frq=0.75,arp.spd=0.66,dty.cyc=0.35,lpf.frq=0.17,lfp.swp=0.83,lpf.rsn=0.51\}\cf7\par
+\cf8    *\cf9\par
+\cf7\par
+\cf5 Model=Enemy5\cf0\{life=50,speed=20,\cf5 weapon1name=Bullet5,weapon1x=0,weapon1y=0,weapon2name=Bullet5,weapon2x=1,weapon2y=2,weapon3name=Bullet5,weapon3x=0,weapon3y=4, bgm=\cf0 46413A41464948443D3C3844484948383F4448494846413A41464947433D3C3743474947373E4347494746413A41464948443D3C3844484948383F4448494845403940454847433C3B3743474847373E43474847\cf5\}\par
+\cf7  \cf8 <\cf7 wwWWK\'af\\-_\par
+       \\_/ \\- \par
+\cf8   <\cf7 www=-(+\}\cf8 E\cf7\par
+       /\'af\\ /-\par
+\cf8  <\cf7 mmMMK_/-\'af\par
+\par
+\cf5 Model=Bullet5\{hurt=15,interval=150,speed=25,dstart=160,dend=200,burst=3,cd=2500,sfxr=2,vol=0.5,wav=0,env.sst=0.02,env.pch=0.12,env.dcy=0.56,frq.bse=0.13,arp.frq=0.0,arp.spd=0.77,dty.cyc=0.62,lpf.frq=0.16,lfp.swp=0.83,lpf.rsn=0.94\}\cf7\par
+\cf8 <+>\cf9\par
+\cf7\par
+\cf5 Model=Enemy6\cf0\{life=100,speed=20,\cf5 weapon1name=Bullet6,weapon1x=1,weapon1y=2, bgm=\cf0 BG46413a41464948443d3c3844484948383f44484948\cf5\}\par
+\cf7  \\\'af\'af\\\par
+  )<===\cf4 >\cf7\par
+  \cf8 8\cf7 )--)\par
+  )<===\cf4 >\cf7\par
+ /__/\par
+\par
+\cf0 Model=\cf5 Bullet6\{hurt=30,interval=50,speed=30,dstart=120,dend=240,burst=20,cd=2000, sfxr=1, wav=3, env.sst=0.075, env.dcy=0.22, frq.bse=0.75, frq.sld=-0.68, hpf.frq=0.91\}\cf7\par
+\cf0 Image=1\par
+\cf8 <\cf7 =\cf8 -\cf0\par
+Image=2\par
+\cf8 <\cf7 =\cf0\par
+\cf7\par
+\cf5 Model=Enemy7\cf0\{life=110,speed=40,\cf5 weapon1name=Bullet7,weapon1x=6,weapon1y=3, bgm=\cf0 BG46413a41464948443d3c3844484948383f44484948\cf5\}\par
+  \cf7   ___ ___\par
+  _/  \\V/  \\_\par
+ /\\\\__\cf4 /\cf8  \\\cf7 __//\\\par
+ \\//  \cf8\\_/\cf7   \\\\/\par
+  \'af\\__/A\\__/\'af\par
+\par
+\cf5 Model=Bullet7\{hurt=30,interval=15,speed=30,dstart=0,dend=1440,burst=240,cd=1500, sfxr=1, wav=1, env.sst=0.07, env.dcy=0.15, frq.bse=0.18, frq.sld=-0.60, hpf.frq=0.05\}\cf7\par
+\cf0 Image=1\par
+\cf4 <(\par
+\cf0 Image=2\par
+\cf8 (>\cf10\par
+\cf5\par
+Model=Enemy8\cf0\{life=120,speed=15,\cf5 weapon1name=Bullet8,weapon1x=9,weapon1y=1\cf0 ,\cf5 weapon2name=Bullet8,weapon2x=11,weapon2y=2,weapon3name=Bullet8,weapon3x=7,weapon3y=3,weapon4name=Bullet8,weapon4x=7,weapon4y=7\cf0 ,\cf5 weapon5name=Bullet8,weapon5x=11,weapon5y=8,weapon6name=Bullet8,weapon6x=9,weapon6y=9, bgm=\cf0 BG46413a41464948443d3c3844484948383f44484948\cf5\}\par
+\cf0 Image=1\par
+     \cf7 /\'af/\'af\'af\'af\'af\'af\'af\'af\'af"-,__\par
+    /_/ \cf8 [+]\cf7    [+]_,-'\par
+   /_/ [] \cf8 [+] \cf7  __-'-,____\par
+  /\f1 _/\f0  \cf8 [+]\cf7   (_) [+]  [+-'\par
+ /_/=================-,____\par
+(_(\cf11 while\cf7 (\cf12 1\cf7 )\cf13 fire\cf7 ();(-,__,-'\par
+ \\ \\=============\\___        \par
+  \\\'af\\ \cf8 [+]\cf7   (_) [+] /___     ,\par
+   \\\'af\\\cf8  \cf7 [] \cf8 [+] \cf7     \cf8 [+\cf7 -'  , </\par
+    \\\'af\\ \cf8 [+]\cf7   (_) '-,__         \\> \par
+     \\_\\______________/     \par
+\cf0 Image=2\par
+     \cf7 /\'af/\'af\'af\'af\'af\'af\'af\'af\'af"-,__\par
+    /_/ \cf8 [+]\cf7    [+]_,-'\par
+   /_/ [] \cf8 [+] \cf7  __-'-,____\par
+  /\f1 _/\f0  \cf8 [+]\cf7   (_) [+]  \cf8 [+\cf7 -'\par
+ /_/=================-,____\par
+(_(\cf11 while\cf7 (\cf12 1\cf7 )\cf13 fire\cf7 ();(-,__,-'\par
+ \\ \\=============\\___      ,  \par
+  \\\'af\\ \cf8 [+]\cf7   (_) [+] /___  </\par
+   \\\'af\\\cf8  \cf7 [] \cf8 [+] \cf7     [+-'  ,\par
+    \\\'af\\ \cf8 [+]\cf7   (_) '-,__   \\>  ___\par
+     \\_\\______________/      \\/_\\_\par
+                \par
+\cf5 Model=Bullet8\{hurt=10,interval=100,speed=30,dstart=150,dend=210,burst=3,cd=2000, sfxr=2, wav=3, env.sst=0.14, env.pch=0.31, env.dcy=0.19, frq.bse=0.07, frq.sld=0.023, flg.ofs=0.51, flg.swp=-0.035\}\cf7\par
+\cf8 x\cf7\par
+\cf0\par
+\cf5 Model=Enemy9\cf0\{life=200,speed=10\cf5 ,boss=1,weapon1name=Bullet91,weapon1x=8,weapon1y=5,weapon2name=Bullet91,weapon2x=6,weapon2y=11,weapon3name=Bullet91,weapon3x=8,weapon3y=17,weapon4name=Bullet92,weapon4x=14,weapon4y=3,weapon5name=Bullet92,weapon5x=14,weapon5y=19\lang1033 , bgm=4A3E4A4C3E4C4D3E4D4F3E45483C4D4C4A3E4A4C3E4C4D3E4A4C3E484C4D4C484A3E4A4C3E4C3E4D3E4D4F3E45483C4D4C4A453E453E4D453E4C433C4C4D000000004A3E4A4C3E4C4D3E4D4F3E45483C4D4C4A3E4A4C3E4C4D3E4A4C3E484C4D4C484A3E4A4C3E4C3E4D3E4D4F3E45483C4D4C4A453E453E4D453E4C433C4C4D01004B3F4B4D3F4D4E3F4E503F46493D4E4D4B3F4B4D3F4D4E3F4B4D3F494D4E4D494B3F4B4D3F4D3F4E3F4E503F46493D4E4D4B463F463F4E463F4D443D4D4E0100004B3F4B4D3F4D4E3F4E503F46493D4E4D4B3F4B4D3F4D4E3F4B4D3F494D4E4D494B3F4B4D3F4D3F4E3F4E503F46493D4E4D4B463F463F4E463F4D443D4D4E01014A3E4A4C3E4C4D3E4D4F3E45483C4D4C4A3E4A4C3E4C4D3E4A4C3E484C4D4C484A3E4A4C3E4C3E4D3E4D4F3E45483C4D4C4A453E453E4D453E4C433C4C4D00014A3E4A4C3E4C4D3E4D4F3E45483C4D4C4A3E4A4C3E4C4D3E4A4C3E484C4D4C484A3E4A4C3E4C3E4D3E4D4F3E45483C4D4C4A453E453E4D453E4C433C4C4D00004B3F4B4D3F4D4E3F4E503F46493D4E4D4B3F4B4D3F4D4E3F4B4D3F494D4E4D494B3F4B4D3F4D3F4E3F4E503F46493D4E4D4B463F463F4E463F4D443D4D4E01004A3E4A4C3E4C4D3E4D4F3E45483C4D4C4A3E4A4C3E4C4D3E4A4C3E484C4D4C484A3E4A4C3E4C3E4D3E4D4F3E45483C4D4C4A453E453E4D453E4C433C4C4D0000\cf0\lang2052\}\par
+\cf7            /\'af/\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af/\'af)\par
+          /\'af/  [+]   [+]/_/\par
+         /\'af/  []   [+]\cf8  \cf7 /_/\par
+       \cf8  \cf7 /\'af/  \cf8 [+]\cf7   (_) /_/\par
+       /_/___________/_/\par
+      \cf8 /\cf7  <XXXXXXXXXXX\{ (\par
+\cf0      \cf7 /\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\\\par
+    / /| - /| - /| - /|\\\par
+   /-<=E -<=E -<=E -<=E \\\par
+  / - \\|\cf8  \cf7 - \\| - \\| - \\| /\cf8\\\cf7\par
+ \cf8 /\cf7 _____________________/\cf8  /\\\par
+(\cf7      <XXXXXXXXXXX\{   ( \cf8 ( (\par
+\cf7  \cf8\\\cf7\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\\\cf8  \\/\cf7\par
+  \\ - /| - /| - /| - /| \\\cf8 /\cf7\par
+   \\-<=E -<=E -<=E -<=E /\par
+    \\ \\| - \\| - \\| - \\|/\par
+     \\________________/\par
+      \cf8\\\cf7  <XXXXXXXXXXX\{ (\par
+       \\\'af\\\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\'af\\\'af\\\par
+        \\_\\  \cf8 [+]\cf7   (_) \\_\\\par
+         \\_\\  []   [+] \\_\\\par
+          \\_\\  [+]  (_) \\_\\\par
+           \\_\\___________\\_)\par
+\cf5 Model=Bullet91\{hurt=30,interval=100,speed=40,dstart=180,dend=180,burst=1,cd=3000,missle=1\cf0 , sfxr=1, wav=3, env.sst=0.12, env.pch=0.143, env.dcy=0.53, frq.bse=0.08, frq.sld=-0.15, vbr.str=0.17, vbr.spd=0.47, flg.ofs=-0.037, flg.swp=-0.087\cf5\}\cf7\par
+\cf8 <\cf7 XXXXXXXXXXX\cf8\{\par
+\cf5 Model=Bullet92\{hurt=20,interval=100,speed=40,dstart=180,dend=180,burst=4,cd=2000\cf0 ,sfxr=1,frq.bse=0.27,frq.sld=-0.4,env.sst=0.2,env.dcy=0.1\cf5\}\cf7\par
+\cf8 x\par
+\cf0 Model=EnemyTiny\{life=2,speed=30,\cf5 weapon1name=BulletTiny,\cf0 weapon1x=1,weapon1y=1\}\par
+\cf7       \cf10 /|\cf14\par
+\cf7     \cf10 -\cf8 <\cf10 =\cf8 E\cf7\par
+      \cf10\\|\cf7\par
+\cf5 Model=BulletTiny\{hurt=10,interval=50,speed=10,dstart=180,dend=180,burst=1,cd=4000\cf0 ,sfxr=1,vol=0.5,frq.bse=0.27,frq.sld=-0.4,env.sst=0.2,env.dcy=0.1\cf5\}\cf7\par
+\cf8    -\par
+\cf0\par
+Model=Laser\{life=6,speed=5,powerup=Bullet02,sfxr=1,frq.bse=0.55,frq.sld=0.19,env.sst=0.03,env.dcy=0.37,env.pch=0.56,vbr.str=0.3,vbr.spd=0.7\}\par
+Image=1\par
+\cf15 [L]\cf3\par
+\cf0 Image=2\par
+\cf2 [L]\cf15\par
+\cf3\par
+\cf0 Model=Bullet02\{hurt=2,interval=100,speed=40,dstart=0,dend=0,burst=1,cd=0,sfxr=1,wav=2,frq.bse=0.48,frq.sld=-0.5,env.atk=0.1,env.sst=0.1,env.dcy=0.07\cf5 ,env.pch=0.7,hpf.frq=0.4\cf0\}\par
+\cf7      \cf3 ====\par
+\par
+\cf5 Model=Cannon\{\cf0 life=6,\cf5 speed=7\cf0 ,powerup=Bullet03\cf5 ,\cf0 sfxr=1,frq.bse=0.45,frq.sld=0.19,env.sst=0.03,env.dcy=0.37,env.pch=0.56,vbr.str=0.3,vbr.spd=0.7\cf5\}\cf3\par
+\cf0 Image=1\par
+\cf15 [C]\cf3\par
+\cf0 Image=2\par
+\cf2 [C]\cf3\par
+\cf0\par
+Model=Bullet03\{hurt=2,interval=100,speed=40,dstart=-10,dend=10,burst=3,cd=0,sfxr=1,wav=2,frq.bse=0.48,frq.sld=-0.5,env.atk=0.1,env.sst=0.1,env.dcy=0.07\cf5 ,env.pch=0.7,hpf.frq=0.4\cf0\}\par
+\cf7      \cf3 =>\par
+\cf0\par
+\par
+Model=Star1\par
+\cf7  \cf16 .\cf0\par
+\par
+Model=Star2\par
+\cf16  +\cf17\par
+\cf0\par
+Model=Star3\par
+\cf16 o\cf0\par
+\par
+Model=Star4\par
+\cf7\highlight2  |\par
+-O-\par
+ |\highlight0\par
+\cf0\par
+Model=Picture1\par
+\cf5 Image=1\cf0\par
+\cf16                 ===              \par
+               ======           \par
+              ========           \par
+             =========           \par
+           ==========            \par
+   ====== =====================  \par
+  ======= ====================== \par
+ ======== ====================== \par
+ ======== =====================  \par
+ ======== =====================  \par
+ ======== ====================   \par
+ ======== ====================   \par
+ ======== ===================    \par
+ ======== ==================     \par
+  ======= =================     \par
+   ====== ===============       \par
+\cf0                                  \par
+\cf5 Image=2\cf0\par
+\cf16              ===              \par
+             ======           \par
+             ========           \par
+            =========           \par
+           ==========            \par
+   ====== =====================  \par
+  ======= ====================== \par
+ ======== ====================== \par
+ ======== =====================  \par
+ ======== =====================  \par
+ ======== ====================   \par
+ ======== ====================   \par
+ ======== ===================    \par
+ ======== ==================     \par
+  ======= =================     \par
+   ====== ===============       \par
+\cf0                                  \par
+Model=Picture2\par
+\cf16               ,,,,,,\par
+          o#'9MMHb':'-,o,\par
+       .oH":HH$' "' ' -*R&o,\par
+      dMMM*""'`'      .oM"HM?.\par
+    ,MMM'          "HLbd< ?&H\\\par
+   .:MH ."\\          ` MM  MM&b\par
+  . "*H    -        &MMMMMMMMMH:\par
+  .    dboo        MMMMMMMMMMMM.\par
+  .   dMMMMMMb      *MMMMMMMMMP.\par
+  .    MMMMMMMP        *MMMMMP .\par
+  '    `#MMMMM           MM6P ,\par
+   '    `MMMP"           HM*`,\par
+    '    :MM             .- ,\par
+     '.   `#?..  .       ..'\par
+        -.   .         .-\par
+          ''-.oo,oo.-''\par
+         \par
+          bob allison\par
+\par
+\cf5 Model=\cf0 Picture3\cf16\par
+             ___---___     \par
+          .--\\        --.  \par
+        ./.;_.\\     __/~ \\.\par
+       /;  / `-'  __\\    . \\\par
+      / ,--'     / .   .;   \\\par
+     | .|       /       __   |\par
+    |__/    __ |  . ;   \\ | . |\par
+    |      /  \\ \\_   . ;| \\___|\par
+    |      \\  .~\\ \\__,--'     |\par
+     |     | . ; ~~~~\\_    __|\par
+      \\    \\   .  .  ; \\  /_/\par
+       \\   /         . |  ~/\par
+        ~\\ \\   .      /  /~\par
+          ~--___ ; ___--~  \par
+                ---      \par
+                JT\par
+\cf18\par
+\cf5 Model=\cf0 Picture4\par
+\cf16         .-. _,,,,,_ .-.\par
+       ( , ' :   : ' , )\par
+        /    :   :    \\\par
+       ;    0.---.0    ;\par
+        \\  /   _   \\  /\par
+         \\ |  (_)  | /\par
+       ." `\\  -'-  /` ".\par
+      /     `"""""`     \\\par
+     /   .'   .-== '.    \\\par
+    /   /       .-=='\\    \\\par
+   (   /              \\    )\par
+    '-;`.             .';-'\par
+    /_  `-.______ .-` __\\\par
+   /`  `\\  /      `\\  /   `\\\par
+   \\    | /         \\ |    /\par
+    `'--'`           `'--'`\par
+             jgs\par
+\cf5 Model=\cf0 Picture5\par
+\cf5 Image=1\cf16\par
+                     __,----v---\cf7 -\cf16 ,_\par
+             _\cf7 ,\cf16 --'''\'af (_)__/  (_)  \'af''-_\f1\par
+\f0          ,-'  (_)  ,-""    ",_      (_) ',\par
+       /_   _--'''(        ,' ''''--_   _ \\\par
+      >(_)''       ""===="'          ''(_)\cf7 <\cf16\par
+     |   __   \f1  \f0       /           __       / \par
+     ', (__)   __   ;    __     (__)   _,'\par
+      '\cf7 o\cf16 _     (__)  ;   (__)      _o,-'\par
+        '''--,_o____A_____\cf7 o\cf16 ,--''''\par
+\par
+                     Hank\par
+\cf5 Image=2\cf16\par
+                     __\cf7 ,\cf16 ----v----,_\par
+             _,--'''\'af (_)__/  (_)  \'af''\cf7 -\cf16 _\f1\par
+\f0          ,-'  (_)  ,-""    ",_      (_) ',\par
+       /_   _--'''(        ,' ''''--_   _ \\\par
+      \cf7 >\cf16 (_)''       ""===="'          ''(_)<\par
+     |   __   \f1  \f0       /           __       / \par
+     ', (__)   __   ;    __     (__)   _,'\par
+      'o_     (__)  ;   (__)      _\cf7 o\cf16 ,-'\par
+        '''--,_\cf7 o\cf16 ____A_____o,--''''\par
+\par
+                     Hank  \par
+\cf5 Model=\cf0 Picture6\par
+\cf16\\      Q,  r\'af\'af', \par
+ |     //_//\'af\'af',| cn\par
+/     /    \\__//-//\par
+'-,_ / // Hank  \\/\par
+    |\cf7 .\cf16 |/  /// /\\ |\par
+   /\\_>""==,,/\\/\cf7 .\cf16 /\par
+  // |\cf7 ,,\cf16 /|   |\f1\\\f0 _/\par
+  " /  / /\cf7 "-\cf16 /   \par
+   / ,/ /  /J\par
+   L/   | /\par
+        '='\cf0\par
+\cf18               \par
+\cf5 Model=LevelUp\{speed=20,bgm=BG00\cf0 46\cf5 47484901010000494900\}\par
+\cf18      \cf8 _\cf18      \cf19 _\cf18         \cf20  _\par
+\cf18  \cf9 |\cf18   \cf8 |_\cf18  \cf21 |\cf18  \cf21 /\cf19 |_\cf18  \cf22 |\cf18    \cf23 | |\cf20 |_|\cf18\par
+ \cf9 |_\cf18  \cf8 |_\cf18  \cf21 |/\cf18  \cf19 |_\cf18  \cf22 |_\cf18   \cf23 |_|\cf20 |\cf18\par
+\par
+\cf5 Model=Menu\{speed=20\}\cf7\par
+|\cf15 Share...\cf24  \cf7 |\par
+|---------|\par
+|\cf15 Music:On \cf7 |\par
+|---------|\par
+|\cf2 <-\cf15 Inst.\cf2 ->\cf7 |\par
+'---------'\par
+   Menu\par
+\cf18\par
+\cf5 Model=PlayAgain\cf18\par
+\cf10 Image=1\par
+\cf16 [\cf7  Play Again \cf16 ]\cf25\par
+\cf10 Image=2\par
+\cf16 [\cf7  \cf2 Play Again \cf16 ]\cf10\par
+\cf18\line\cf5 Model=GameOver\{speed=10\}\cf18\par
+\cf9     ____      ____      __   __     _____\par
+   /:___\\    /:_ :\\    /::\\ /::\\   /:____\\\par
+  /:/ __    /:/_|:|   /:|:|/:|:|  /:/__\par
+ /:/ /_:\\  /:___ :|  /:/|:/:/|:| /:____\\\par
+ \\:\\__/:/ /:/   |:| /:/ |: / |:|/:/___\par
+  \\____/  \\/    \\_| \\/  \\_/  \\_|\\_____\\\par
+     ____   _    _   _____   _____\par
+    /:__:\\ |:|  /:| /:____\\ /:__ :\\\par
+   /:/  \\:\\|:| /:/ /:/__   /:/__):|\par
+  /:/   /:/|:|/:/ /:____\\ /:_  __/\par
+  \\:\\__/:/ |:/:/ /:/___  /:/ \\:\\\par
+   \\____/  \\__/  \\_____\\ \\/   \\_\\ \par
+\cf14\par
+\cf5 Model=LostWord1\par
+\cf7 Game over!\cf5\par
+\par
+Model=LostWord2\par
+\cf7 You lost.\cf5\par
+\par
+Model=LostWord3\par
+\cf7 Never mind.\cf5\par
+\par
+Model=LostWord4\par
+\cf7 Let's play again.\cf5\par
+\par
+Model=LostWord5\par
+\cf7 Duang!\par
+\cf5\par
+Model=LostWord6\par
+\cf7 What a pity!\par
+\cf5\par
+Model=LostWord7\par
+\cf7 I like ASCII.\par
+\par
+\cf5 Model=LostWord8\par
+\cf7 I like MIDI.\par
+\par
+\cf5 Model=LostWord9\par
+\cf7 It's all about fonts.\par
+\cf5\par
+Model=LostWord10\par
+\cf7 Just for fun.\par
+\cf5\par
+Model=YouWin\{speed=10\}\par
+\cf15 __    _   ____     _     _    _    __    _ ______   ___     _ \par
+\\:\\  /:| /:__:\\   /:|   /:|  |:\\  /::\\  /:|\\_ :__\\ /: :\\   /:|\par
+ \\:\\/:/ /:/  \\:\\ /:/   /:/   |:| /:|:| /:/  /:/   /:/|:|  /:/\par
+  \\ :/ /:/   /://:/   /:/    |:|/:/|:|/:/  /:/   /:/ |:| /:/\par
+ _/:/  \\:\\__/:/ \\:\\__/:/     |:/:/ |:/:/__/:/_  /:/  |:|/:/\par
+ \\_/    \\____/   \\____/      \\__/  \\__/ \\_____\\ \\/   \\___/\cf19\par
+\cf4\par
+\cf5\par
+Model=WinWord1\par
+\cf7 Yeah!\par
+\cf5\par
+Model=WinWord2\par
+\cf7 Congratulations!\cf5\par
+\par
+Model=WinWord3\par
+\cf7 You! Win!\cf5\par
+\par
+Model=WinWord4\par
+\cf7 Awesome...\cf5\par
+\par
+Model=WinWord5\par
+\cf7 Well done!\par
+\cf5\par
+Model=WinWord6\par
+\cf7 I like to move it move it.\par
+\cf5\par
+Model=WinWord7\par
+\cf7 I like ASCII.\par
+\par
+\cf5 Model=WinWord8\par
+\cf7 I like MIDI.\par
+\par
+\cf5 Model=WinWord9\par
+\cf7 It's all about fonts.\par
+\cf5\par
+Model=WinWord10\par
+\cf9 J\cf8 us\cf21 t\cf7  \cf21 f\cf26 or\cf7  \cf3 f\cf11 u\cf12 n\cf7 .\cf5\par
+\cf14\par
+}
+ 

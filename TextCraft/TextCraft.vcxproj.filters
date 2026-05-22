@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{a7a54fb8-dc7f-458b-8de7-59467429ad1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core\Chiptune">
+      <UniqueIdentifier>{3b657709-08c3-45c9-bc4b-f27ddc482c68}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Core\GameObject.c">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\Scene.c">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="TextCraft.cpp" />
+    <ClCompile Include="Core\Chiptune\sfxr_soundeffects.c">
+      <Filter>Core\Chiptune</Filter>
+    </ClCompile>
+    <ClCompile Include="Core\Synth.c">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="WaveOut.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Core\Scene.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\GameObject.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Synth.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Core\Chiptune\sfxr_soundeffects.h">
+      <Filter>Core\Chiptune</Filter>
+    </ClInclude>
+    <ClInclude Include="WaveOut.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Core\Chiptune\LICENSE">
+      <Filter>Core\Chiptune</Filter>
+    </None>
+    <None Include="Core\Chiptune\README.md">
+      <Filter>Core\Chiptune</Filter>
+    </None>
+  </ItemGroup>
+</Project>
